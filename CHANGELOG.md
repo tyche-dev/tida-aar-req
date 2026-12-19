@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3, editorial note — 19 December 2026
+
+No requirement text changed; the version recorded in the DataTracker is unchanged.
+
+- Status after the first FG-TIDA meeting: the proposal stays in the incubation queue; the README, the Note and the
+  placement paragraph say so and point to the separate contribution that asks the second meeting for a decision
+  ([AAR-HOME](https://tyche-dev.github.io/tida-aar-home/)).
+- Proposed timetable: the Paris dates are replaced by the second, third and fourth meetings.
+
 ## 0.3, editorial note — 27 November 2026
 
 No requirement text changed; the version recorded in the DataTracker is unchanged.

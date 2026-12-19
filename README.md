@@ -5,6 +5,10 @@ Record-side requirements. **Proposal for a new FG-TIDA work item, draft 0.3**, s
 records it as contribution [FG-TIDA-INCUBATION-002](https://tida-datatracker.org/doc/fg-tida-contribution-8/), state
 Submitted. It is not adopted Focus Group text.
 
+**Status after the first meeting.** The meeting did not decide which group does this work, and the proposal stays in
+the incubation queue. A separate contribution to the second meeting (Geneva, 26–27 January 2027) asks for that
+decision: [AAR-HOME](https://tyche-dev.github.io/tida-aar-home/).
+
 📄 **[Web page](https://tyche-dev.github.io/tida-aar-req/)** ·
 📥 **[PDF](https://tyche-dev.github.io/tida-aar-req/specification.pdf)**
 

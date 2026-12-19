@@ -20,6 +20,10 @@ If the Focus Group places the work in an existing working group, or in one forme
 group's deliverables, and no competing charter is opened: "the requirements travel, and the drafting responsibility
 travels with them" (@OlehVasylenko2000, 1 September 2026).
 
+The first meeting did not place the work. The Dispatch Committee named 2 options: a group on records and
+accountability with this document as base text, or an explicit assignment to WG8 or WG2 by a charter amendment. A
+separate contribution to the second meeting sets out both with ready text: https://tyche-dev.github.io/tida-aar-home/.
+
 Editor
 ------
 
@@ -30,9 +34,11 @@ and the cadence, are for the group to set.
 Proposed timetable
 ------------------
 
-Paris, 30 November – 1 December 2026: decision on the work item and its placement. Before the 2nd meeting (Geneva,
-26–27 January 2027): a consolidated D1 draft for review. The editor takes part remotely and can present the item
-when the meeting takes it up.
+Second meeting (Geneva, 26–27 January 2027): decision on the home of the work. Third meeting (Geneva, 24–25 June
+2027): D1 agreed by the receiving group, and a first draft of D2. Fourth meeting (end of November 2027): D2 agreed,
+and both deliverables submitted to the plenary. The consolidated text of D1 as it stands is
+:ref:`chapter-requirements`. The editor takes part in the second meeting remotely and can present the item when the
+meeting takes it up.
 
 Attribution
 -----------

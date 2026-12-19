@@ -144,6 +144,10 @@ the first FG-TIDA meeting (Paris, 30 November – 1 December 2026). The TIDA Dat
 FG-TIDA-INCUBATION-002, state Submitted. It is not adopted Focus Group text. The requirement text it summarises
 stands in the posted comments listed in :ref:`chapter-annexes`.
 
+The first meeting did not decide which group does this work, and the proposal stays in the incubation queue. A
+separate contribution to the second meeting (Geneva, 26–27 January 2027) asks for that decision:
+https://tyche-dev.github.io/tida-aar-home/.
+
 .. Intellectual Property Rights — section commented out. To restore it, remove the
    leading ".." and the indentation below, and re-add a ".. raw:: latex" block with
    "\osiacenternextsection" before the heading (to centre it on the PDF).
